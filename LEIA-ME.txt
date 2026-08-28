@@ -1,0 +1,7 @@
+FÁCIL PEDIDO — FRONT-END ORIGINAL ATUALIZADO
+
+Este pacote restaura o layout original do sistema, anterior ao redesign escuro.
+Arquivo principal: index.html
+
+Mantém o front com as alterações já feitas antes do redesign, incluindo RH, clientes,
+preços por cliente, pagamentos e demais ajustes visuais/funcionais presentes na versão aprovada.
